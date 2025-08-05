@@ -1,0 +1,247 @@
+/* Base styles */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f0f4f8;
+  color: #333;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+  transition: background 0.3s ease;
+}
+
+/* Container for all sections */
+section {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+  padding: 2rem 2.5rem;
+  margin: 2rem auto;
+  max-width: 900px;
+
+  /* Animations */
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeSlideUp 0.8s forwards;
+  animation-delay: 0.2s;
+}
+
+/* Stagger animation delay for multiple sections */
+section:nth-child(2) { animation-delay: 0.4s; }
+section:nth-child(3) { animation-delay: 0.6s; }
+section:nth-child(4) { animation-delay: 0.8s; }
+
+/* Animation keyframes */
+@keyframes fadeSlideUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Header styling */
+header {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 0 1rem;
+  background: linear-gradient(90deg, #6a11cb 0%, #2575fc 100%);
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(101, 60, 233, 0.3);
+  color: #fff;
+  padding: 1.5rem 2rem;
+  animation: pulseGlow 3s infinite ease-in-out;
+  color: white;
+}
+
+/* Profile image */
+header img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 4px solid rgba(255, 255, 255, 0.8);
+  object-fit: cover;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+header img:hover {
+  transform: scale(1.1);
+}
+
+/* Pulse glow animation on header */
+@keyframes pulseGlow {
+  0%, 100% {
+    box-shadow: 0 0 20px 4px rgba(101, 60, 233, 0.5);
+  }
+  50% {
+    box-shadow: 0 0 35px 12px rgba(101, 60, 233, 0.8);
+  }
+}
+
+/* Header texts */
+header h1 {
+  font-size: 2.8rem;
+  margin: 0;
+  font-weight: 900;
+  text-shadow: 0 3px 6px rgba(0, 0, 0, 0.3);
+  letter-spacing: 1.5px;
+}
+
+header p {
+  font-size: 1.3rem;
+  margin: 0.3rem 0 0 0;
+  color: #dbe9ff;
+  font-weight: 600;
+}
+
+/* Section titles */
+h2 {
+  font-size: 1.8rem;
+  color: #2575fc;
+  margin-bottom: 1rem;
+  padding-bottom: 0.4rem;
+  position: relative;
+  font-weight: 700;
+  cursor: default;
+  transition: color 0.3s ease;
+}
+
+h2::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 60px;
+  height: 4px;
+  background: linear-gradient(90deg, #6a11cb, #2575fc);
+  border-radius: 2px;
+  transition: width 0.4s ease;
+}
+
+h2:hover {
+  color: #6a11cb;
+}
+
+h2:hover::after {
+  width: 100px;
+}
+
+/* Lists */
+ul {
+  padding-left: 1.5rem;
+  margin: 0;
+  list-style: disc;
+  color: #444;
+}
+
+li {
+  margin-bottom: 0.8rem;
+  font-size: 1.15rem;
+  line-height: 1.5;
+  position: relative;
+  transition: color 0.3s ease;
+  cursor: default;
+}
+
+/* Hover effect for list items */
+li:hover {
+  color: #2575fc;
+  font-weight: 600;
+}
+
+li::before {
+  content: "•";
+  color: #6a11cb;
+  position: absolute;
+  left: -1.2rem;
+  font-size: 1.5rem;
+  line-height: 1;
+  top: 0.2rem;
+}
+
+/* Strong tags */
+strong {
+  color: #2575fc;
+  font-weight: 700;
+}
+
+/* Contact page paragraphs */
+section p {
+  font-size: 1.15rem;
+  margin-bottom: 1rem;
+  color: #555;
+}
+
+/* Declaration page */
+.mt-2 {
+  margin-top: 0.5rem;
+}
+
+.flex {
+  display: flex;
+}
+
+.justify-between {
+  justify-content: space-between;
+}
+
+/* Buttons and links (optional) */
+a, button {
+  display: inline-block;
+  background: linear-gradient(90deg, #6a11cb, #2575fc);
+  color: #fff;
+  padding: 0.55rem 1.2rem;
+  border-radius: 30px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(101, 60, 233, 0.4);
+  transition: background 0.3s ease, transform 0.2s ease;
+  text-decoration: none;
+  user-select: none;
+  margin-top: 1rem;
+}
+
+a:hover, button:hover {
+  background: linear-gradient(90deg, #191a1b, #97939c);
+  transform: scale(1.05);
+  color: white;
+}
+
+/* Responsive adjustments */
+@media (max-width: 640px) {
+  header {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  header img {
+    width: 100px;
+    height: 100px;
+  }
+
+  header h1 {
+    font-size: 2.2rem;
+  }
+
+  header p {
+    font-size: 1.1rem;
+  }
+
+  section {
+    padding: 1.5rem 1.2rem;
+    margin-bottom: 1.8rem;
+  }
+
+  h2 {
+    font-size: 1.5rem;
+  }
+
+  ul li {
+    font-size: 1rem;
+  }
+}

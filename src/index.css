@@ -1,0 +1,189 @@
+/* App.css */
+
+/* Container */
+.app-container {
+  max-width: 64rem;       /* roughly Tailwind's max-w-4xl (1024px) */
+  margin-left: auto;
+  margin-right: auto;
+  padding: 1.5rem;        /* p-6 = 24px */
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  color: #2d3748;         /* Tailwind's gray-800 *//* index.css */
+
+/* ===== Global Styles ===== */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f9fafb;
+  color: #2c3e50;
+  line-height: 1.6;
+}
+
+/* Container for your app content */
+.app-container {
+  max-width: 64rem;
+  margin: 2rem auto;
+  padding: 1.5rem;
+}
+
+/* ===== Home Page Styles ===== */
+
+.home-header {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid #e2e8f0;
+  animation: fadeInDown 0.8s ease forwards;
+  opacity: 0;
+}
+
+.profile-image {
+  width: 128px;
+  height: 128px;
+  border-radius: 50%;
+  border: 5px solid #63b3ed;
+  object-fit: cover;
+  box-shadow: 0 4px 15px rgba(99, 179, 237, 0.4);
+  transition: transform 0.3s ease;
+  animation: popIn 0.8s ease forwards;
+  opacity: 0;
+}
+
+.profile-image:hover {
+  transform: scale(1.05);
+}
+
+.home-name {
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin: 0;
+  letter-spacing: 2px;
+  color: #2c3e50;
+  animation: fadeInLeft 1s ease forwards;
+  opacity: 0;
+}
+
+.home-title {
+  font-size: 1.5rem;
+  color: #3182ce;
+  margin-top: 0.5rem;
+  font-weight: 600;
+  font-style: italic;
+  animation: fadeInLeft 1.2s ease forwards;
+  opacity: 0;
+}
+
+.summary-section {
+  background: #f7fafc;
+  border-radius: 10px;
+  padding: 1.5rem 2rem;
+  box-shadow: 0 6px 18px rgba(50, 50, 93, 0.1);
+  max-width: 700px;
+  line-height: 1.7;
+  color: #34495e;
+  font-size: 1.125rem;
+  margin-top: 1rem;
+  animation: fadeInUp 1.5s ease forwards;
+  opacity: 0;
+}
+
+.summary-section h2 {
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: #2c3e50;
+  border-left: 4px solid #3182ce;
+  padding-left: 0.75rem;
+  box-shadow: 1px 1px 5px rgba(49, 130, 206, 0.2);
+}
+
+/* ===== Animations ===== */
+
+@keyframes fadeInDown {
+  0% {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes popIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.7);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes fadeInLeft {
+  0% {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 600px) {
+  .home-header {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .profile-image {
+    width: 100px;
+    height: 100px;
+    margin-bottom: 1rem;
+  }
+
+  .summary-section {
+    padding: 1rem;
+  }
+}
+
+}
+
+/* Navigation */
+nav {
+  display: flex;
+  gap: 1rem;              /* space between links */
+  border-bottom: 1px solid #e2e8f0;  /* light gray border */
+  padding-bottom: 0.5rem; /* pb-2 = 8px */
+  margin-bottom: 1.5rem;  /* mb-6 = 24px */
+}
+
+/* Links */
+nav a {
+  color: #3182ce;         /* blue-600 */
+  text-decoration: none;
+  font-weight: 500;
+  cursor: pointer;
+  transition: text-decoration 0.2s ease;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}

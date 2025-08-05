@@ -1,0 +1,68 @@
+/* Home.css */
+
+/* Container */
+.home-header {
+  display: flex;
+  align-items: center;
+  gap: 2rem; /* bigger gap */
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid #e2e8f0; /* subtle bottom border */
+}
+
+/* Profile image with shadow and smooth border */
+.profile-image {
+  width: 128px;
+  height: 128px;
+  border-radius: 50%;
+  border: 5px solid #63b3ed; /* soft blue border */
+  object-fit: cover;
+  box-shadow: 0 4px 15px rgba(99, 179, 237, 0.4);
+  transition: transform 0.3s ease;
+}
+.profile-image:hover {
+  transform: scale(1.05);
+}
+
+/* Name styling */
+.home-name {
+  font-size: 2.5rem; /* bigger */
+  font-weight: 800;
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  letter-spacing: 2px;
+  color: #2c3e50;
+}
+
+/* Title styling */
+.home-title {
+  font-size: 1.5rem;
+  color: #3182ce;
+  margin-top: 0.5rem;
+  font-weight: 600;
+  font-style: italic;
+}
+
+/* Summary section */
+.summary-section {
+  background: #f7fafc; /* light gray background */
+  border-radius: 10px;
+  padding: 1.5rem 2rem;
+  box-shadow: 0 6px 18px rgba(50, 50, 93, 0.1);
+  max-width: 700px;
+  line-height: 1.7;
+  color: #34495e;
+  font-size: 1.125rem;
+  margin-top: 1rem;
+}
+
+/* Summary heading */
+.summary-section h2 {
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: #2c3e50;
+  border-left: 4px solid #3182ce;
+  padding-left: 0.75rem;
+  box-shadow: 1px 1px 5px rgba(49, 130, 206, 0.2);
+}
